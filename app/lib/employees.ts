@@ -7,7 +7,6 @@ import emiliePic from "@/public/images/Emilie.jpg";
 import madsPic from "@/public/images/Mads.jpg";
 import ninaPic from "@/public/images/Nina.jpg";
 import daliborPic from "@/public/images/Dalibor.jpg";
-import rebeccaPic from "@/public/images/Rebecca.jpg";
 import safinePic from "@/public/images/Safine.jpg";
 import silhouettePic from "@/public/images/silhouette.png";
 
@@ -19,7 +18,6 @@ const IMAGES: Record<string, StaticImageData> = {
   madsPic,
   ninaPic,
   daliborPic,
-  rebeccaPic,
   safinePic,
   silhouettePic,
 };
