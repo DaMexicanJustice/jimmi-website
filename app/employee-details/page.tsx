@@ -13,14 +13,13 @@ import marckPic from "/public/images/Marck.jpg";
 import ninaPic from "/public/images/Nina.jpg";
 import daliborPic from "/public/images/Dalibor.jpg";
 import madsPic from "/public/images/Mads.jpg";
-import rebeccaPic from "/public/images/Rebecca.jpg";
 import emiliePic from "/public/images/Emilie.jpg";
 import safinePic from "/public/images/Safine.jpg";
 
 // Defining the object structure
 interface Employee {
   name: string;
-  img: "jimmiPic" | "maltePic" | "marckPic" | "ninaPic" | "daliborPic" | "madsPic" | "rebeccaPic" | "emiliePic" | "safinePic";
+  img: "jimmiPic" | "maltePic" | "marckPic" | "ninaPic" | "daliborPic" | "madsPic" | "emiliePic" | "safinePic";
   role: string;
   email: string;
   phone: string;
@@ -51,7 +50,6 @@ const imageMap = {
   daliborPic: daliborPic,
   ninaPic: ninaPic,
   madsPic: madsPic,
-  rebeccaPic: rebeccaPic,
   emiliePic: emiliePic,
   safinePic: safinePic,
 };
